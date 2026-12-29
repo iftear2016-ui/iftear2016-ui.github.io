@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.brandzxstudio.taka365",
+      "sha256_cert_fingerprints": [
+        "57:DD:00:13:BC:C9:1C:3F:62:58:F8:1E:96:45:40:AD:90:F4:C4:7A:7C:DA:38:02:FF:C0:BD:98:F1:90:D0:AE",
+        "D6:81:22:62:A4:29:EE:6C:C4:B7:1B:88:1E:9C:D1:FE:AC:3D:9B:4B:E9:9E:7D:0B:14:AF:8E:EB:CD:F9:A0:B6"
+      ]
+    }
+  }
+]
